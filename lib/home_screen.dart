@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_application/home_slider.dart';
 import 'package:flutter_application/login_screen.dart';
 import 'package:flutter_application/product_item.dart';
 import 'package:flutter_application/product_model.dart';
@@ -55,6 +56,9 @@ class HomeScreen extends StatelessWidget {
               ),
             ),
           ),
+
+          SizedBox(height: 30),
+          HomeSlider(),
           SizedBox(height: 30),
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -80,9 +84,7 @@ class HomeScreen extends StatelessWidget {
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               itemBuilder: (context, index) {
-                return ProductItem(
-                  product: productsData[index],
-                );
+                return ProductItem(product: productsData[index]);
               },
               separatorBuilder: (context, index) => SizedBox(width: 12),
 
