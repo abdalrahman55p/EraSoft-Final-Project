@@ -57,8 +57,11 @@ class HomeScreen extends StatelessWidget {
             ),
           ),
 
+          
           SizedBox(height: 30),
+
           HomeSlider(),
+
           SizedBox(height: 30),
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -77,6 +80,8 @@ class HomeScreen extends StatelessWidget {
               ),
             ],
           ),
+
+
           SizedBox(height: 20),
 
           SizedBox(

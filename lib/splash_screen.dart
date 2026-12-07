@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_application/bottom_nav_bar_screen.dart';
+import 'package:flutter_application/welcome_screen.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -19,10 +20,9 @@ class _SplashScreenState extends State<SplashScreen> {
 
   void nextPage() {
     Future.delayed(Duration(seconds: 2), () {
-      Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => BottomNavBarScreen()),
-      );
+      Navigator.pushReplacement(
+        context, MaterialPageRoute(builder: (context)=>WelcomeScreen())
+        );
     });
   }
 
